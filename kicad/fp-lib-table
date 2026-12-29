@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "pcb-piano")(type "KiCad")(uri "${KIPRJMOD}/libs/pcb-piano.pretty")(options "")(descr ""))
+  (lib (name "pcb-piano-art")(type "KiCad")(uri "${KIPRJMOD}/art/pcb-piano-art.pretty")(options "")(descr ""))
+)

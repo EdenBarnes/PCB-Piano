@@ -1,0 +1,53 @@
+# ---------- KiCad ----------
+# Personal window layout and preferences
+*.kicad_prl
+# Backups, autosaves and lock files
+*-backups/
+.history/
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.bak
+*.bck
+*.lck
+\#auto_saved_files#
+# Caches
+fp-info-cache
+*-cache.dcm
+# Generated files
+kicad/fab/
+*.net
+*.dsn
+*.ses
+
+# ---------- LaTeX ----------
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+# Made from logo.svg by the svg package
+svg-inkscape/
+# Compiled manual
+manual/main.pdf
+
+# ---------- Excel ----------
+# Lock file that exists while the workbook is open
+~$*
+# PDF exported from the workbook
+bom/*.pdf
+
+# ---------- Operating system and editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp

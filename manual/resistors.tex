@@ -1,0 +1,49 @@
+% Color bands of every resistor in the kit (five-band code, 1% tolerance).
+% Each row: references / value / band 1 / band 2 / band 3 / multiplier / tolerance
+\begingroup
+\definecolor{band Black}{HTML}{111111}
+\definecolor{band Brown}{HTML}{7B3F14}
+\definecolor{band Red}{HTML}{D32222}
+\definecolor{band Orange}{HTML}{F58220}
+\definecolor{band Yellow}{HTML}{FFDD00}
+\definecolor{band Green}{HTML}{1E8E3E}
+\definecolor{band Violet}{HTML}{7D3CB5}
+\definecolor{band Gray}{HTML}{8C8C8C}
+\definecolor{band White}{HTML}{FFFFFF}
+\definecolor{band Gold}{HTML}{C9A227}
+\definecolor{resistor body}{HTML}{BFDDEE}
+\begin{tikzpicture}[y=-1cm]
+  % Headings
+  \begin{scope}[font=\footnotesize\bfseries]
+    \node[right] at (0,-0.85) {Reference};
+    \node[right] at (3,-0.85) {Value};
+    \foreach \x/\t in {6/1st digit, 7.6/2nd digit, 9.2/3rd digit, 10.8/Multiplier, 13/Tolerance}
+      \node at (\x,-0.85) {\t};
+  \end{scope}
+  \draw (0,-0.55) -- (14.6,-0.55);
+  % Resistors
+  \foreach \refs/\val/\a/\b/\c/\d/\e [count=\i from 0] in {%
+  {R18}/{\qty{47}{\ohm}}/Yellow/Violet/Black/Gold/Brown,
+  {R6}/{\qty{82}{\ohm}}/Gray/Red/Black/Gold/Brown,
+  {R7, R8, R9}/{\qty{91}{\ohm}}/White/Brown/Black/Gold/Brown,
+  {R10, R11, R12}/{\qty{110}{\ohm}}/Brown/Brown/Black/Black/Brown,
+  {R13, R14, R15}/{\qty{130}{\ohm}}/Brown/Orange/Black/Black/Brown,
+  {R16, R17}/{\qty{150}{\ohm}}/Brown/Green/Black/Black/Brown,
+  {R4}/{\qty{750}{\ohm}}/Violet/Green/Black/Black/Brown,
+  {R1\textsuperscript{*}, R5}/{\qty{1}{\kilo\ohm}}/Brown/Black/Black/Brown/Brown,
+  {R2\textsuperscript{*}}/{\qty{1.5}{\kilo\ohm}}/Brown/Green/Black/Brown/Brown,
+  {R3\textsuperscript{*}}/{\qty{4.7}{\kilo\ohm}}/Yellow/Violet/Black/Brown/Brown%
+  }{
+    \begin{scope}[shift={(0,1.12*\i)}]
+      \node[right] at (0,0) {\refs};
+      \node[right] at (3,0) {\val};
+      \draw[line width=1.5pt, black!45] (4.6,0) -- (5.2,0) (13.8,0) -- (14.4,0);
+      \draw[fill=resistor body, rounded corners=4pt] (5.2,-0.27) rectangle (13.8,0.27);
+      \foreach \x/\col in {6/\a, 7.6/\b, 9.2/\c, 10.8/\d, 13/\e}{
+        \draw[thin, fill=band \col] (\x-0.24,-0.27) rectangle (\x+0.24,0.27);
+        \node[below, font=\footnotesize, inner sep=2pt] at (\x,0.29) {\strut\col};
+      }
+    \end{scope}
+  }
+\end{tikzpicture}
+\endgroup

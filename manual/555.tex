@@ -1,0 +1,50 @@
+\begin{tikzpicture}[transform shape]
+    % 555 Timer
+    \draw[thick] (-1.5,-1.5) rectangle (1.5,1.5);
+	\node at (0, 0.225) {U1};
+    \node at (0,-0.225) {555};
+    \foreach \y/\n/\p in {1/DIS/7, 0/THR/6, -1/TRIG/2}
+      \draw (-1.5,\y) node[right,font=\tiny]{\n} -- (-2,\y)
+        node[midway,above,font=\tiny]{\p} coordinate (-\n);
+    \draw (1.5,0) node[left,font=\tiny]{OUT} -- (2,0)
+      node[midway,above,font=\tiny]{3} coordinate (-OUT);
+    \foreach \x/\n/\p in {-0.5/RST/4, 0.5/VCC/8}
+      \draw (\x,1.5) node[below,font=\tiny]{\n} -- (\x,2)
+        node[midway,right,font=\tiny]{\p} coordinate (-\n);
+    \foreach \x/\n/\p in {-0.5/GND/1, 0.5/CTRL/5}
+      \draw (\x,-1.5) node[above,font=\tiny]{\n} -- (\x,-2)
+        node[midway,right,font=\tiny]{\p} coordinate (-\n);
+    
+	\node[vcc](N1) at (0.5, 3.5){} node[anchor=south] at (N1.text){\qty{9}{\volt}};
+	\draw (0.5, 3.5) |- (-0.5, 3) -| (-0.5, 2);
+	\draw (0.5, 3) -| (0.5, 2);
+	\draw (-4, 3) to[american resistor, l2={R4} and {\qty{750}{\ohm}}] (-4, 1);
+	\draw (-0.5, 3) -- (-4, 3);
+	\draw (-6, 1) -- (-2, 1);
+	\draw (-6, -0) -- (-2, -0);
+	\draw (-3, -0) -| (-3, -1) -- (-2, -1);
+    
+	% Keyboard, shown as its equivalent resistance
+    \draw (-6, 1) |- (-7, 1.5) to[variable american resistor, l_={$R_\mathrm{key}$}] (-7, -0.5) -| (-6, 0);
+    \draw[dashed] (-8.4, -0.9) rectangle (-5.6, 1.9);
+    \node[above, align=center, font=\small] at (-7, 1.9) {Stylus and keyboard\\(R5--R17)};
+    \node[above right, font=\tiny] at (-5.6, 1) {KEYS};
+    \node[above right, font=\tiny] at (-5.6, 0) {STYLUS};
+    
+	\draw (-4, -0) to[ecapacitor, l2_={C1} and {\qty{1}{\micro\farad}}] (-4, -2);
+	\node[ground] at (-4, -2){};
+	\node[ground] at (-0.5, -2){};
+	% Output: R18 and C2 in series with the speaker
+	\draw (2, -0) to[american resistor, l2={R18} and {\qty{47}{\ohm}}, l2 halign=c, l2 valign=b] (4, -0);
+	\draw (4, -0) to[ecapacitor, l2={C2} and {\qty{10}{\micro\farad}}, l2 halign=c, l2 valign=b] (6, -0);
+	\draw (6, -0) to[loudspeaker, l={LS1}] (6, -2);
+	\node[ground] at (6, -2){};
+	\draw (-2.5, -4) to[american resistor, l2_={R2} and {\qty{1.5}{\kilo\ohm}}, l2 halign=c] (-0.5, -4);
+	\draw (1.5, -4) to[american resistor, l2_={R3} and {\qty{4.7}{\kilo\ohm}}, l2 halign=c] (3.5, -4);
+	\draw (-0.5, -4) to[american potentiometer, l2_={RV1} and {\qty{10}{\kilo\ohm}}, l2 halign=c] (1.5, -4);
+	\draw (0.5, -3.44) |- (0.5, -2);
+	\node[vcc](N4) at (-2.5, -4){} node[anchor=south] at (N4.text){\qty{9}{\volt}};
+	\node[ground] at (3.5, -4){};
+	\foreach \p in {(-0.5,3), (0.5,3), (-4,1), (-4,0), (-3,0)}
+		\node[circ] at \p {};
+\end{tikzpicture}

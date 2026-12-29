@@ -1,0 +1,404 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage[siunitx]{circuitikz}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs, tabularx}        % tables
+\usepackage{float}                     % [H] = place exactly here
+\usepackage{enumitem}                  % list spacing
+\usepackage[most]{tcolorbox}           % tip and warning boxes
+\usepackage[hidelinks, hyperfootnotes=false]{hyperref} % clickable links, except footnotes
+\usepackage[nameinlink, capitalise, noabbrev]{cleveref} % \cref (load after hyperref)
+
+% Helpers
+
+% Red to-do note
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+% \begin{warning} ... \end{warning} and \begin{tip} ... \end{tip}
+\newtcolorbox{warning}{colback=red!5, colframe=red!60!black, title=Warning, fonttitle=\bfseries}
+\newtcolorbox{tip}{colback=blue!4, colframe=blue!45!black, title=Tip, fonttitle=\bfseries}
+
+% \step{photo file}{title}{instructions}
+% Uses photos/<file> if it exists, otherwise draws a placeholder.
+\newcounter{step}
+\newcommand{\step}[3]{%
+  \par\medskip\noindent\refstepcounter{step}%
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{0pt}%
+    \IfFileExists{photos/#1}%
+      {\includegraphics[width=\linewidth]{photos/#1}}%
+      {\fbox{\parbox[c][3.6cm][c]{\dimexpr\linewidth-2\fboxsep-2\fboxrule}%
+        {\centering\small Photo:\\\texttt{\detokenize{photos/#1}}}}}%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}%
+    \textbf{Step \thestep: #2}\par\smallskip #3
+  \end{minipage}\par\medskip}
+
+% Tick box for the parts lists
+\newcommand{\tick}{$\square$}
+
+\title{\includegraphics[height=4cm]{logo.pdf}\\[1em] PCB Piano Manual\\[0.5em] \large Version 1.0.0}
+\author{Eden Barnes}
+\date{December 2026}
+\hypersetup{pdftitle={PCB Piano Manual}, pdfauthor={Eden Barnes}}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\clearpage
+
+\section{Introduction}
+
+The PCB Piano is a small electronic instrument that is played similarly to a piano. Touching the stylus to a
+key completes a circuit, and each key plays a different note, covering one
+octave from C4 to C5.
+
+It is designed both for individuals building a single kit at home and for
+classes building many at once.
+
+\todo{Add a photo of the finished board.}
+
+This manual has three main parts:
+\begin{itemize}[nosep]
+  \item \textbf{\Cref{sec:parts}} lists the parts and tools you need.
+  \item \textbf{\Cref{sec:assembly,sec:testing}} cover building, testing and tuning.
+  \item \textbf{\Cref{sec:theory}} explains how the circuit works. You don't
+        need it to build the kit.
+\end{itemize}
+
+\begin{warning}
+  Soldering irons get hot enough to burn skin instantly. Work in a ventilated
+  space, wear eye protection when soldering and clipping leads, and wash your
+  hands afterwards. Leave the battery out until \cref{sec:testing}.
+\end{warning}
+
+\input{license-note}
+
+\clearpage
+\section{Parts and Tools}\label{sec:parts}
+
+\subsection{Required components}
+
+\begin{table}[H]
+  \centering
+  \caption{Required components}\label{tab:required}
+  \begin{tabularx}{\linewidth}{c c l X l l}
+    \toprule
+     & Qty & Reference & Description & Value & Part number \\
+    \midrule
+    \tick & 1 & U1            & 555 timer, DIP-8 & --                       & LM555CN/NOPB \\
+    \tick & 1 & BT1           & Battery holder   & --                       & 1294 \\
+    \tick & 1 & --            & \qty{9}{\volt} alkaline battery & --         & 6LF22XWA/B \\
+    \tick & 1 & LS1           & Speaker          & --                       & AST-03208MR-R \\
+    \tick & 1 & SW1           & SPDT switch      & --                       & EG1218 \\
+    \tick & 1 & --            & Stylus: alligator clip lead & --             & 2407 \\
+    \tick & 1 & C1            & Capacitor        & \qty{1}{\micro\farad}    & 860020672005 \\
+    \tick & 1 & C2            & Capacitor        & \qty{10}{\micro\farad}   & 860160672009 \\
+    \tick & 1 & R4            & Resistor         & \qty{750}{\ohm}          & MFR-25FTE52-750R \\
+    \tick & 1 & R5            & Resistor         & \qty{1}{\kilo\ohm}       & MFR-25FRF52-1K \\
+    \tick & 1 & R6            & Resistor         & \qty{82}{\ohm}           & MFR-25FBF52-82R \\
+    \tick & 3 & R7, R8, R9    & Resistor         & \qty{91}{\ohm}           & MFR50SFTE52-91R \\
+    \tick & 3 & R10, R11, R12 & Resistor         & \qty{110}{\ohm}          & MFR50SFTE52-110R \\
+    \tick & 3 & R13, R14, R15 & Resistor         & \qty{130}{\ohm}          & MFR-25FRF52-130R \\
+    \tick & 2 & R16, R17      & Resistor         & \qty{150}{\ohm}          & MFR-25FBF52-150R \\
+    \tick & 1 & R18           & Resistor         & \qty{47}{\ohm}           & MFR50SFTE52-47R \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+You also need the PCB Piano circuit board, which is not in the bill of
+materials. Each kit uses one stylus lead. They are sold in packs of ten, so if
+you are building a single kit, any alligator clip lead or piece of wire you
+already have will work.
+
+Resistors must be within \qty{5}{\percent} of their marked value. The ones listed
+are \qty{1}{\percent} parts, which cost about the same and keep the notes closer
+to their correct pitch.
+
+\clearpage
+\subsection{Optional components}
+
+The board works without these. Each group can be added on its own.
+
+\begin{table}[H]
+  \centering
+  \caption{Optional components}\label{tab:optional}
+  \begin{tabularx}{\linewidth}{c c l X l l}
+    \toprule
+     & Qty & Reference & Description & Value & Part number \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{LED power indicator\footnotemark}} \\
+    \tick & 1 & R1       & Resistor              & \qty{1}{\kilo\ohm}   & MFR-25FRF52-1K \\
+    \tick & 1 & D1       & LED, \qty{5}{\milli\metre} & --              & WP7113ID \\
+    \addlinespace
+    \multicolumn{6}{l}{\textbf{Tuner\footnotemark}} \\
+    \tick & 1 & RV1      & Trimmer potentiometer & \qty{10}{\kilo\ohm}  & 3386P-1-103LF \\
+    \tick & 1 & R2       & Resistor              & \qty{1.5}{\kilo\ohm} & MFR-25FBF52-1K5 \\
+    \tick & 1 & R3       & Resistor              & \qty{4.7}{\kilo\ohm} & MFR-25FTF52-4K7 \\
+    \addlinespace
+    \multicolumn{6}{l}{\textbf{Stylus mounting points}} \\
+    \tick & 1 or 2 & TP1, TP2 & Test point       & --                   & 5011 \\
+    \addlinespace
+    \multicolumn{6}{l}{\textbf{Standoffs\footnotemark}} \\
+    \tick & 4 & --       & M3 nylon standoff     & \qty{10}{\milli\metre} & 25510 \\
+    \tick & 4 & --       & M3 nylon screw        & \qty{6}{\milli\metre}  & 29341 \\
+    \addlinespace
+    \multicolumn{6}{l}{\textbf{Battery holder screws\footnotemark}} \\
+    \tick & 4 & --       & M2.5 nylon flat head screw & \qty{8}{\milli\metre} & 50M025045H008 \\
+    \tick & 4 & --       & M2.5 nylon nut        & --                     & 4687 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+\addtocounter{footnote}{-3}
+\footnotetext{\textbf{Highly recommended.} The light reminds you to turn the instrument off, so you don't drain the battery by accident.}
+\stepcounter{footnote}
+\footnotetext{\textbf{Highly recommended.} Component values always vary slightly, so your instrument is unlikely to play in tune without the tuner.}
+\stepcounter{footnote}
+\footnotetext{\textbf{Highly recommended.} Standoffs keep the board level and stop the pins underneath from scratching your table.}
+\stepcounter{footnote}
+\footnotetext{Double-sided tape works instead of these screws. Use one or the other, so the holder doesn't pull on its solder joints when you change the battery.}
+
+\subsection{Tools}
+\begin{itemize}[nosep]
+  \item Soldering iron and solder
+  \item Flush cutters
+  \item Multimeter, for checking resistor values
+  \item Wire strippers (only if you solder the stylus wire)
+  \item Tuner app or frequency counter (tuner option only)
+  \item Small flathead screwdriver (tuner, standoffs and battery holder screws only)
+  \item Double-sided tape (only if you don't use the battery holder screws)
+\end{itemize}
+
+\clearpage
+\section{Assembly}\label{sec:assembly}
+
+Fit the shortest parts first so the board sits flat while you solder. For each
+part: insert it, check it against the silkscreen, solder it, then clip the leads.
+
+\todo{Add a photo or drawing of the bare board with the part locations.}
+
+\cref{fig:resistors} shows the color bands on every resistor in the kit. Start
+reading from the end \emph{opposite} the band that sits slightly apart from the
+others.
+
+\begin{figure}[H]
+  \centering
+  \input{resistors}
+  \caption{Resistor color bands, with the name of each color underneath. Parts marked * are optional.}
+  \label{fig:resistors}
+\end{figure}
+
+\begin{warning}
+  Many of the resistors look alike, so check the bands carefully or measure each
+  one with a multimeter before you solder it. Take extra care with the
+  \qty{110}{\ohm} and \qty{1}{\kilo\ohm} resistors. They have the same bands in
+  reverse order, so one looks like the other when it is turned around.
+\end{warning}
+
+\step{01-resistors.jpg}{Resistors}{%
+  Fit R4 to R18, using \cref{fig:resistors} to find each one. Resistors can go in
+  either way round.
+
+  \emph{Optional:} fit R1 for the LED, and R2 and R3 for the tuner.}
+
+\step{02-timer.jpg}{555 timer (U1)}{%
+  Line up the notch on the chip with the notch on the silkscreen, as in
+  \cref{fig:pinout}. Check that all eight pins are through the board before
+  soldering. Touch something grounded first, because static can damage the chip.}
+
+\step{03-capacitors.jpg}{Capacitors (C1 and C2)}{%
+  C1 is \qty{1}{\micro\farad} and C2 is \qty{10}{\micro\farad}. The value is
+  printed on the body, so check it before you fit each one.
+
+  Both are polarized. The longer lead is positive and goes in the hole marked
+  $+$. The stripe on the body marks the negative side.}
+
+\step{04-switch.jpg}{Power switch (SW1)}{%
+  Hold the switch flat against the board, solder one pin, check that it is
+  straight, then solder the rest.}
+
+\step{05-optional.jpg}{Optional parts}{%
+  \begin{itemize}[nosep, leftmargin=*]
+    \item \textbf{LED (D1):} the longer lead is positive.
+    \item \textbf{Tuner (RV1):} fits one way round.
+    \item \textbf{Test points (TP1, TP2):} only needed if you want to solder the
+          stylus wire. Fit either one or both.
+  \end{itemize}}
+
+\step{06-speaker.jpg}{Speaker (LS1)}{%
+  \todo{How the speaker mounts, and its polarity if marked.}}
+
+\step{07-battery.jpg}{Battery holder (BT1)}{%
+  Match the polarity to the silkscreen, then secure the holder in one of these
+  ways before you solder it:
+  \begin{itemize}[nosep, leftmargin=*]
+    \item \textbf{Screws:} push the four \qty{8}{\milli\metre} flat head
+          screws down through the holder and the board, then add the nuts
+          underneath. Tighten each screw only until it is snug, then stop. The
+          screws are soft nylon and will strip if you force them.
+    \item \textbf{Tape:} stick the holder down with double-sided tape.
+  \end{itemize}
+  Do not fit the battery yet.}
+
+\step{08-stylus.jpg}{Stylus}{%
+  The stylus is an alligator clip lead. Clip one end to the large metal pad on
+  the board. The clip on the other end is the tip you touch to the keys.
+
+  \emph{Optional:} for a permanent connection, cut the clip off one end, strip
+  the wire and solder it to TP1 or TP2. Both connect to the same place, so use
+  whichever suits you.}
+
+\step{09-standoffs.jpg}{Standoffs (optional)}{%
+  Fit these last, once all the soldering is done. Push a \qty{6}{\milli\metre}
+  screw down through each corner hole and screw a standoff onto it from below.
+  Tighten them gently, because nylon threads strip easily.}
+
+\begin{figure}[htbp]
+  \centering
+  \input{pinout}
+  \caption{555 timer pinout, seen from above. Pin 1 is to the left of the notch.}
+  \label{fig:pinout}
+\end{figure}
+
+\section{Testing and Tuning}\label{sec:testing}
+
+\subsection{Before connecting the battery}
+\begin{enumerate}[nosep]
+  \item Look for solder bridges and dull or incomplete joints.
+  \item Check the direction of U1, C1, C2 and, if fitted, D1.
+  \item With the switch on and no battery, measure the resistance between the
+        battery terminals. A reading near \qty{0}{\ohm} means there is a short.
+\end{enumerate}
+
+\subsection{First power-up}
+Fit the battery, turn on the switch and touch the stylus to each key. You
+should hear a different note from each one, rising from C4 to C5.
+
+\subsection{Tuning (tuner option only)}
+Hold the stylus on F$\sharp$4 and turn RV1 until your tuner reads
+\qty{370}{\hertz}. The other keys then fall close to their correct notes, as
+shown in \cref{fig:keyboard}.
+
+\subsection{Troubleshooting}
+\begin{table}[H]
+  \centering
+  \caption{Common problems}\label{tab:trouble}
+  \begin{tabularx}{\linewidth}{l X}
+    \toprule
+    Problem & Things to check \\
+    \midrule
+    No sound at all       & Battery, switch, direction of U1, direction of C1 and C2, solder joints on R18 and the speaker \\
+    Some keys are silent  & Solder joints on R5 to R17. A break silences every key beyond it. \\
+    One interval is wrong & A resistor of the wrong value between those two keys \\
+    All notes are off     & Values of R4, R5 and C1. Adjust RV1 if fitted. \\
+    All notes are far too low & C1 and C2 swapped \\
+    LED does not light    & Direction of D1, value of R1 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\clearpage
+\section{How It Works}\label{sec:theory}
+
+\subsection{Overview}
+A 555 timer (U1) switches its output on and off hundreds of times a second,
+and the speaker turns that into a tone. The stylus and keyboard set how fast it
+switches, which sets the pitch. \Cref{fig:555} shows the main circuit, and
+\cref{fig:555-inside} shows what is inside the 555.
+
+\begin{figure}[htbp]
+  \centering
+  \input{555}
+  \caption{555 timer circuit}
+  \label{fig:555}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \input{555-inside}
+  \caption{555 timer internal circuit}
+  \label{fig:555-inside}
+\end{figure}
+
+\subsection{The 555 oscillator}\label{sec:oscillator}
+The 555 watches the voltage on C1 and repeats two phases:
+\begin{enumerate}[nosep]
+  \item \textbf{Charging.} C1 charges from the supply through $R_4$ and
+        $R_\mathrm{key}$, and the output is high. This ends when C1 reaches
+        $\tfrac{2}{3}V_{CC}$.
+  \item \textbf{Discharging.} Pin 7 connects to ground, so C1 discharges
+        through $R_\mathrm{key}$, and the output is low. This ends when C1
+        falls to $\tfrac{1}{3}V_{CC}$, and the cycle starts again.
+\end{enumerate}
+The frequency of the tone is
+\begin{equation}
+  f \approx \frac{1.44}{(R_4 + 2R_\mathrm{key})\,C_1}
+  \label{eq:frequency}
+\end{equation}
+
+\todo{Optional: add a plot of the C1 voltage and the output.}
+
+\subsection{The keyboard}
+The keys are joined by a chain of resistors, R5 to R17, shown in
+\cref{fig:keyboard}. Touching a key puts every resistor between that key and
+pin 7 into the circuit, and their sum is $R_\mathrm{key}$. Lower notes use more
+of the chain. With no key touched, C1 has no path to charge through, so there
+is no sound.
+
+\begin{figure}[htbp]
+  \centering
+  \resizebox{\linewidth}{!}{\input{keyboard}}
+  \caption{Stylus and keyboard circuit, with F$\sharp$4 tuned to \qty{370.0}{\hertz}}
+  \label{fig:keyboard}
+\end{figure}
+
+\paragraph{Example: A4.} The stylus connects R5, R6, R7 and R8:
+\begin{align*}
+  R_\mathrm{key} &= 1000 + 82 + 91 + 91 = \qty{1264}{\ohm} \\
+  f &\approx \frac{1.44}{(750 + 2 \times 1264) \times \num{1e-6}} \approx \qty{439}{\hertz}
+\end{align*}
+This is very close to the standard pitch for A4, \qty{440}{\hertz}.
+
+\subsection{The tuner}
+Real parts are never exactly their marked value. C1 alone can be off by
+\qty{20}{\percent}, which would shift every note. RV1, R2 and R3 form an
+adjustable voltage divider that sets the voltage on pin 5 (CTRL). This moves
+the level at which charging stops, from $\tfrac{2}{3}V_{CC}$ to
+$V_\mathrm{CTRL}$, and the lower level to half of that. The frequency becomes
+\begin{equation}
+  f = \frac{1}{C_1\left[(R_4 + R_\mathrm{key})
+      \ln\dfrac{V_{CC} - V_\mathrm{CTRL}/2}{V_{CC} - V_\mathrm{CTRL}}
+      + R_\mathrm{key}\ln 2\right]}
+  \label{eq:tuned}
+\end{equation}
+Raising $V_\mathrm{CTRL}$ makes C1 take longer to charge, which lowers the pitch.
+
+\subsection{The output}
+The output (pin 3) reaches the speaker through R18 and C2, connected in series.
+
+\paragraph{C2 blocks DC.} C2 blocks the steady (DC) part of the output, which
+would only waste power and heat the speaker, and passes the changing part that
+makes the sound. This matters most when no key is touched, because the output can
+then rest high. Without C2, current would flow through R18 and the speaker the
+whole time, draining the battery even while the instrument is silent.
+
+\paragraph{R18 limits the current.} Each time the output switches, C2 lets the
+sudden change straight through, so for a moment only R18 and the
+\qty{8}{\ohm} speaker limit the current. Even if the full \qty{9}{\volt} appeared
+across them, the current would be at most
+\begin{equation*}
+  I_\mathrm{max} = \frac{\qty{9}{\volt}}{\qty{47}{\ohm} + \qty{8}{\ohm}}
+  \approx \qty{164}{\milli\ampere}
+\end{equation*}
+which is within the \qty{200}{\milli\ampere} that the 555 can supply. Without
+R18, the speaker alone would try to draw far more than that.
+
+\subsection{The power indicator}
+D1 lights when the power is on, and R1 limits its current. If the LED drops
+about \qty{2}{\volt}, the current is roughly
+$(\qty{9}{\volt} - \qty{2}{\volt})/\qty{1}{\kilo\ohm} = \qty{7}{\milli\ampere}$.
+
+\end{document}
