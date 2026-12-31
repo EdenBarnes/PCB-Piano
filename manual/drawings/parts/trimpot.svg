@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="18.198mm" height="21.693mm" viewBox="-9.874 -13.5 18.198 21.693">
+<title>Trimpot</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<path id="below-lead-3-edge" inkscape:label="below-lead-3-edge" d="M -1.683,-1.647 L -1.683,1.431" style="fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-3-edge" inkscape:label="lead-3-edge" d="M -1.683,-1.955 L -1.683,-1.647" style="fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-3" inkscape:label="below-lead-3" d="M -1.683,-1.647 L -1.683,1.431" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-3" inkscape:label="lead-3" d="M -1.683,-1.955 L -1.683,-1.647" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-2-edge" inkscape:label="below-lead-2-edge" d="M 1.628,-0.467 L 1.628,2.611" style="fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-2-edge" inkscape:label="lead-2-edge" d="M 1.628,-0.775 L 1.628,-0.467" style="fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-2" inkscape:label="below-lead-2" d="M 1.628,-0.467 L 1.628,2.611" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-2" inkscape:label="lead-2" d="M 1.628,-0.775 L 1.628,-0.467" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-1-edge" inkscape:label="below-lead-1-edge" d="M 0.054,2.115 L 0.054,5.193" style="fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-1-edge" inkscape:label="lead-1-edge" d="M 0.054,1.807 L 0.054,2.115" style="fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-1" inkscape:label="below-lead-1" d="M 0.054,2.115 L 0.054,5.193" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-1" inkscape:label="lead-1" d="M 0.054,1.807 L 0.054,2.115" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="body-side" inkscape:label="body-side" d="M -6.874,-2.096 L -3.556,5.087 L -3.556,2.132 L -6.874,-5.051 Z" style="fill:#8f8f8f;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="body-front" inkscape:label="body-front" d="M -3.556,5.087 L 5.324,2.54 L 5.324,-0.415 L -3.556,2.132 Z" style="fill:#a8a8a8;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="body-top" inkscape:label="body-top" d="M -6.874,-5.051 L 2.006,-7.598 L 5.324,-0.415 L -3.556,2.132 Z" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="screw" inkscape:label="screw" cx="-1.222" cy="-2.605" rx="1.5" ry="1.182" style="fill:#ffffff;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="slot" inkscape:label="slot" d="M -2.284,-2.485 L -0.31,-3.051 L -0.16,-2.725 L -2.133,-2.159 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+<circle id="label" inkscape:label="label" cx="0" cy="-10.5" r="0.5" style="fill:#0066ff;stroke:none"/>
+<circle id="pin-3" inkscape:label="pin-3" cx="-1.683" cy="1.431" r="0.35" style="fill:#00aa44;stroke:none"/>
+<circle id="pin-2" inkscape:label="pin-2" cx="1.628" cy="2.611" r="0.35" style="fill:#00aa44;stroke:none"/>
+<circle id="pin-1" inkscape:label="pin-1" cx="0.054" cy="5.193" r="0.35" style="fill:#00aa44;stroke:none"/>
+</g>
+</svg>

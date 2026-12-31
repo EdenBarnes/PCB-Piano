@@ -34,10 +34,8 @@ kicad/fab/
 *.fdb_latexmk
 *.synctex.gz
 *.synctex(busy)
-# Made from logo.svg by the svg package
-svg-inkscape/
-# Compiled manual
-manual/main.pdf
+# Compiled manual and build files
+manual/build/
 
 # ---------- Excel ----------
 # Lock file that exists while the workbook is open
@@ -51,3 +49,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 *.swp
+
+# ---------- Python ----------
+__pycache__/

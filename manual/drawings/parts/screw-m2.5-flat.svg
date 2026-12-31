@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="10.7mm" height="17.91mm" viewBox="-5.35 -9 10.7 17.91">
+<title>M2.5 flat head screw, 8 mm</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<path id="below-shaft-side" inkscape:label="below-shaft-side" d="M -1.25,0 L -1.25,4.925 A 1.25,0.985 0 0 0 1.25,4.925 L 1.25,0 A 1.25,0.985 0 0 1 -1.25,0 Z" style="fill:#ffffff;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="below-shaft-top" inkscape:label="below-shaft-top" cx="0" cy="0" rx="1.25" ry="0.985" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread" inkscape:label="below-thread" d="M -1.25,0.616 A 1.25,0.985 0 0 0 1.25,0.616" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-2" inkscape:label="below-thread-2" d="M -1.25,1.108 A 1.25,0.985 0 0 0 1.25,1.108" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-3" inkscape:label="below-thread-3" d="M -1.25,1.601 A 1.25,0.985 0 0 0 1.25,1.601" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-4" inkscape:label="below-thread-4" d="M -1.25,2.093 A 1.25,0.985 0 0 0 1.25,2.093" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-5" inkscape:label="below-thread-5" d="M -1.25,2.586 A 1.25,0.985 0 0 0 1.25,2.586" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-6" inkscape:label="below-thread-6" d="M -1.25,3.078 A 1.25,0.985 0 0 0 1.25,3.078" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-7" inkscape:label="below-thread-7" d="M -1.25,3.571 A 1.25,0.985 0 0 0 1.25,3.571" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-8" inkscape:label="below-thread-8" d="M -1.25,4.063 A 1.25,0.985 0 0 0 1.25,4.063" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-thread-9" inkscape:label="below-thread-9" d="M -1.25,4.556 A 1.25,0.985 0 0 0 1.25,4.556" style="fill:none;stroke:#000000;stroke-width:0.18;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="head-side" inkscape:label="head-side" d="M -2.35,-0.862 L -1.25,0 A 1.25,0.985 0 0 0 1.25,0 L 2.35,-0.862 Z" style="fill:#a8a8a8;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="head-top" inkscape:label="head-top" cx="0" cy="-0.862" rx="2.35" ry="1.852" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="slot" inkscape:label="slot" d="M -1.759,-0.609 L 1.554,-1.559 L 1.759,-1.115 L -1.554,-0.165 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+<circle id="label" inkscape:label="label" cx="0" cy="-6" r="0.5" style="fill:#0066ff;stroke:none"/>
+<circle id="pin-1" inkscape:label="pin-1" cx="0" cy="4.925" r="0.35" style="fill:#00aa44;stroke:none"/>
+</g>
+</svg>

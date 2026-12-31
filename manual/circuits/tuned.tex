@@ -1,0 +1,27 @@
+% C1 voltage for A4 at two tuner settings.
+% Times are in ms: C1 = 1 uF, R4 = 750, Rkey = 1264 ohms, VCC = 9 V.
+\begin{tikzpicture}[x=2.35cm, y=0.3cm, font=\small,
+    charge/.style={draw=black, line width=1.1pt},
+    discharge/.style={draw=black, line width=1.1pt}]
+  \def\td{0.876}
+  % V_CTRL, charge time, vertical shift, periods shown, description
+  \foreach \v/\tc/\s/\n/\d in {5/0.978/0/3/Higher pitch, 7/2.037/-3.7/2/Lower pitch} {
+    \begin{scope}[yshift=\s cm]
+      \pgfmathsetmacro{\T}{\tc+\td}
+      \pgfmathtruncatemacro{\last}{\n-1}
+      \foreach \k in {0,...,\last} \fill[black!7] (\k*\T,0) rectangle (\k*\T+\tc,9);
+      \draw[->] (0,0) -- (0,9.8); \draw[->] (0,0) -- (6.05,0) node[below left]{Time};
+      \node[left] at (0,0) {0};
+      \draw[densely dashed, black!50] (0,9) node[left, black]{$V_{CC}$} -- (5.85,9);
+      \draw[densely dashed, black!50] (0,\v) node[left, black]{$V_\mathrm{CTRL}=\qty{\v}{\volt}$} -- (5.85,\v);
+      \draw[densely dashed, black!50] (0,\v/2) node[left, black]{$\tfrac12V_\mathrm{CTRL}$} -- (5.85,\v/2);
+      \foreach \k in {0,...,\last} {
+        \draw[charge, domain=0:\tc, samples=40, shift={(\k*\T,0)}] plot (\x,{9-(9-\v/2)*exp(-\x/2.014)});
+        \draw[discharge, domain=0:\td, samples=40, shift={(\k*\T+\tc,0)}] plot (\x,{\v*exp(-\x/1.264)});
+      }
+      \draw[<->] (0,1) -- node[fill=black!7, inner sep=1pt, font=\footnotesize]{$t_\mathrm{charge}$} (\tc,1);
+      \draw[<->] (\tc,1) -- node[fill=white, inner sep=1pt, font=\footnotesize]{$t_\mathrm{discharge}$} (\T,1);
+      \node[above right, font=\footnotesize\bfseries] at (0.05,9) {\d};
+    \end{scope}
+  }
+\end{tikzpicture}

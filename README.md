@@ -6,10 +6,12 @@ a key to play a note, over one octave from C4 to C5.
 | Folder | Contents |
 |---|---|
 | `kicad/` | Schematic and circuit board (KiCad) |
-| `bom/` | Parts list, order calculator and prices |
+| `bom/` | Parts list, order calculator, and prices |
 | `manual/` | Assembly and theory manual (LaTeX) |
 
-To build one, start with the manual, then order the parts using the BOM.
+To build one, download the manual, BOM, and board manufacturing files from the
+[Releases page](https://github.com/EdenBarnes/PCB-Piano/releases). Start with the
+manual, then order the parts using the BOM.
 
 ## License
 
@@ -47,12 +49,12 @@ The Logo and the Artwork are not covered by the licenses above.
 The interlocking triangles mark, copyright (c) 2026 Eden Barnes. It is on the
 back of the circuit board and in the manual.
 
-<img src="manual/logo.svg" alt="The Logo" width="160">
+<img src="manual/images/logo.svg" alt="The Logo" width="160">
 
 Files:
 
-- [`manual/logo.svg`](manual/logo.svg)
-- [`manual/logo.pdf`](manual/logo.pdf)
+- [`manual/images/logo.svg`](manual/images/logo.svg)
+- [`manual/images/logo.pdf`](manual/images/logo.pdf)
 - [`kicad/art/pcb-piano-art.pretty/Eden_Logo.kicad_mod`](kicad/art/pcb-piano-art.pretty/Eden_Logo.kicad_mod)
 
 #### The Artwork
@@ -76,7 +78,7 @@ copies of the circuit board and its manual, and only for non-commercial
 use. You may not use either one separately.
 
 If you change the design, or make it for commercial use, remove the Logo, the
-Artwork and the artwork credit first.
+Artwork, and the artwork credit first.
 
 "Commercial use" means making or selling boards or kits for profit. Personal
 use, teaching, and sharing or selling boards at cost are not commercial use.

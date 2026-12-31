@@ -1,0 +1,188 @@
+# The assembly drawings, in building order.
+# Run "python make_steps.py" after changing this file.
+
+[files]
+board = "board-top.svg"
+layout = "board-layout.svg"
+parts = "parts"
+steps = "steps"
+images = "../images"
+
+[style]
+# Board layers to leave out of the step drawings, by name.
+hide_layers = ["Copper"]
+board_color = "#ffffff"
+printing_color = "#8a8a8a"
+key_line_color = "#777777"
+
+# Which part drawing each component uses.
+[components]
+resistor = ["R1", "R2", "R3", "R4", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17", "R18"]
+resistor-sideways = ["R5"]
+dip-8 = ["U1"]
+trimpot = ["RV1"]
+test-point = ["TP1", "TP2"]
+slide-switch = ["SW1"]
+led = ["D1"]
+capacitor = ["C1", "C2"]
+speaker = ["LS1"]
+battery-holder = ["BT1"]
+
+# Each step:
+#   name       file name of the drawing
+#   new        components added in this step
+#   optional   true if some builders skip it (dashed in later drawings)
+#   lift       how far the new parts float above the board, in mm
+#   width      width of the view in mm; height is optional (default is 2/3 of width)
+#   shift      moves the view [right, down], in mm
+#   labels     moves labels [right, down], in mm: "all" or a component name
+#   label_size text size of the labels, in mm
+#   extra      loose parts such as screws: part, at (names of holes, or [right, down]
+#              from the top left corner of the board in mm), lift, and optionally
+#              under = true to draw them behind the board, or through = the height in mm
+#              where they enter another part, so the guide line is drawn over it
+#   finished   true to show everything from the earlier steps at full strength
+#   swap       a different part drawing for a component in this step only
+#   inset      a small extra picture: part, and at = [right, down] from the top left
+
+[[step]]
+name = "01-keyboard-resistors"
+new = ["R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17"]
+lift = 7
+width = 105
+height = 57
+shift = [0, 3]
+labels = { all = [4.4, 21.1], R5 = [0.5, 1.5] }
+label_size = 1.9
+
+[[step]]
+name = "02-resistors"
+new = ["R4", "R18"]
+lift = 7
+width = 48
+height = 42
+shift = [1, 0]
+
+[[step]]
+name = "03-led-resistor"
+new = ["R1"]
+optional = true
+lift = 7
+width = 48
+height = 42
+shift = [8, 1]
+
+[[step]]
+name = "04-tuner-resistors"
+new = ["R2", "R3"]
+optional = true
+lift = 7
+width = 48
+height = 42
+shift = [4, 1]
+
+[[step]]
+name = "05-timer"
+new = ["U1"]
+lift = 12
+width = 60
+height = 33.3
+shift = [0, -3]
+
+[[step]]
+name = "06-tuner"
+new = ["RV1"]
+optional = true
+lift = 13
+width = 60
+height = 33.3
+shift = [0, -5]
+
+[[step]]
+name = "07-test-points"
+new = ["TP1", "TP2"]
+optional = true
+lift = 8
+width = 60
+height = 33.3
+shift = [-8, 0]
+
+[[step]]
+name = "08-switch"
+new = ["SW1"]
+lift = 12
+width = 60
+height = 33.3
+shift = [6, -5]
+
+[[step]]
+name = "09-led"
+new = ["D1"]
+optional = true
+lift = 16
+width = 60
+height = 33.3
+shift = [12, -7.7]
+inset = { part = "led-side", at = [35.5, 1.5] }
+
+[[step]]
+name = "10-capacitors"
+new = ["C1", "C2"]
+lift = 17
+width = 64
+height = 35.5
+shift = [11, -5]
+labels = { C1 = [6, 12], C2 = [-7, 9] }
+inset = { part = "capacitor-side", at = [39.5, 1.5] }
+
+[[step]]
+name = "11-speaker"
+new = ["LS1"]
+lift = 26
+width = 106
+height = 59
+shift = [-3, -9.5]
+
+[[step]]
+name = "12-battery-holder"
+new = ["BT1"]
+lift = 28
+width = 112
+shift = [-20, -10]
+extra = [{ part = "screw-m2.5-flat", at = ["BT1-hole-m1", "BT1-hole-m2", "BT1-hole-m3", "BT1-hole-m4"], lift = 60, through = 29.6 }]
+
+[[step]]
+name = "13-standoffs"
+new = []
+center = "board"
+width = 270
+height = 149.7
+shift = [0, 2.6]
+extra = [
+  { part = "screw-m3", at = ["H1-hole-m1", "H2-hole-m1", "H3-hole-m1", "H4-hole-m1"], lift = 14 },
+  { part = "standoff-m3", at = ["H1-hole-m1", "H2-hole-m1", "H3-hole-m1", "H4-hole-m1"], lift = -14, under = true },
+]
+
+[[step]]
+name = "14-stylus"
+new = []
+center = "TP2"
+width = 86
+height = 47.8
+shift = [-5, 10]
+extra = [{ part = "alligator-clip", at = [[120, 30]], lift = 0 }]
+inset = { part = "soldered-wire", at = [1.5, 1.5] }
+
+[[step]]
+name = "finished-board"
+new = []
+finished = true
+swap = { BT1 = "battery-holder-loaded" }
+center = "board"
+width = 158
+height = 133
+shift = [0, 3]
+extra = [
+  { part = "screw-m3", at = ["H1-hole-m1", "H2-hole-m1", "H3-hole-m1", "H4-hole-m1"], lift = 0 },
+  { part = "standoff-m3", at = ["H1-hole-m1", "H2-hole-m1", "H3-hole-m1", "H4-hole-m1"], lift = -1.6, under = true },
+]

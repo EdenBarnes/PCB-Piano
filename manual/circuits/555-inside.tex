@@ -16,7 +16,7 @@
   \node[align=center, font=\small] at (FF) {Flip\\Flop};
   \node[npn, tr circle] (T) at (8,-2.8) {};
 
-  % Voltage divider: VCC to ground, tapped at 2/3 and 1/3
+  % Voltage divider: VCC to ground, tapped at V_H and V_L
   \coordinate (hi) at (0,0 |- C2.-);
   \coordinate (lo) at (0,0 |- C1.+);
   \draw (0,5) coordinate (VCC)
@@ -26,8 +26,8 @@
         -- (0,-5) coordinate (GND);
 
   % Comparator inputs (arcs = wire hops over the divider, no connection)
-  \draw (hi) node[circ]{} -- node[below, font=\scriptsize]{$\tfrac23 V_{CC}$} (C2.-);
-  \draw (lo) node[circ]{} -- node[above, font=\scriptsize]{$\tfrac13 V_{CC}$} (C1.+);
+  \draw (hi) node[circ]{} -- node[above]{$V_H$} (C2.-);
+  \draw (lo) node[circ]{} -- node[below]{$V_L$} (C1.+);
   \draw (C2.+) -- (0.18,0 |- C2.+) arc[start angle=0, end angle=180, radius=0.18]
         -- (-1.5,0 |- C2.+) coordinate (THR);
   \draw (hi)   -- (-1.5,0 |- hi)   coordinate (CTRL);

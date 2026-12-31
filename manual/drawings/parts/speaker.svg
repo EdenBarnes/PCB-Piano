@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="37.9mm" height="44.453mm" viewBox="-18.95 -29.5 37.9 44.453">
+<title>Speaker</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<path id="below-lead-N-edge" inkscape:label="below-lead-N-edge" d="M 8.269,-2.372 L 8.269,1.076" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-N-edge" inkscape:label="lead-N-edge" d="M 8.269,-2.987 L 8.269,-2.372" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-N" inkscape:label="below-lead-N" d="M 8.269,-2.372 L 8.269,1.076" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-N" inkscape:label="lead-N" d="M 8.269,-2.987 L 8.269,-2.372" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-P-edge" inkscape:label="below-lead-P-edge" d="M -8.269,2.372 L -8.269,5.819" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-P-edge" inkscape:label="lead-P-edge" d="M -8.269,1.756 L -8.269,2.372" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-P" inkscape:label="below-lead-P" d="M -8.269,2.372 L -8.269,5.819" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-P" inkscape:label="lead-P" d="M -8.269,1.756 L -8.269,2.372" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="side" inkscape:label="side" d="M -15.95,-8.835 L -15.95,-0.616 A 15.95,12.569 0 0 0 15.95,-0.616 L 15.95,-8.835 A 15.95,12.569 0 0 0 -15.95,-8.835 Z" style="fill:#a8a8a8;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="rounded-edge" inkscape:label="rounded-edge" cx="0" cy="-8.835" rx="15.95" ry="12.569" style="fill:#c2c2c2;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="top" inkscape:label="top" cx="0" cy="-9.296" rx="15.2" ry="11.978" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole" inkscape:label="sound-hole" cx="0" cy="-9.296" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-2" inkscape:label="sound-hole-2" cx="1.471" cy="-6.112" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-3" inkscape:label="sound-hole-3" cx="-2.764" cy="-6.701" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-4" inkscape:label="sound-hole-4" cx="-4.235" cy="-9.885" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-5" inkscape:label="sound-hole-5" cx="-1.471" cy="-12.481" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-6" inkscape:label="sound-hole-6" cx="2.764" cy="-11.892" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-7" inkscape:label="sound-hole-7" cx="4.235" cy="-8.708" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-8" inkscape:label="sound-hole-8" cx="8.081" cy="-11.614" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-9" inkscape:label="sound-hole-9" cx="8.469" cy="-8.12" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-10" inkscape:label="sound-hole-10" cx="6.588" cy="-4.94" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-11" inkscape:label="sound-hole-11" cx="2.941" cy="-2.928" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-12" inkscape:label="sound-hole-12" cx="-1.493" cy="-2.623" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-13" inkscape:label="sound-hole-13" cx="-5.528" cy="-4.105" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-14" inkscape:label="sound-hole-14" cx="-8.081" cy="-6.979" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-15" inkscape:label="sound-hole-15" cx="-8.469" cy="-10.473" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-16" inkscape:label="sound-hole-16" cx="-6.588" cy="-13.653" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-17" inkscape:label="sound-hole-17" cx="-2.941" cy="-15.665" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-18" inkscape:label="sound-hole-18" cx="1.493" cy="-15.97" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="sound-hole-19" inkscape:label="sound-hole-19" cx="5.528" cy="-14.488" rx="1.225" ry="0.965" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="outline" inkscape:label="outline" d="M -15.95,-8.835 L -15.95,-0.616 A 15.95,12.569 0 0 0 15.95,-0.616 L 15.95,-8.835 A 15.95,12.569 0 0 0 -15.95,-8.835 Z" style="fill:none;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+<circle id="label" inkscape:label="label" cx="0" cy="-26.5" r="0.5" style="fill:#0066ff;stroke:none"/>
+<circle id="pin-N" inkscape:label="pin-N" cx="8.269" cy="1.076" r="0.35" style="fill:#00aa44;stroke:none"/>
+<circle id="pin-P" inkscape:label="pin-P" cx="-8.269" cy="5.819" r="0.35" style="fill:#00aa44;stroke:none"/>
+</g>
+</svg>

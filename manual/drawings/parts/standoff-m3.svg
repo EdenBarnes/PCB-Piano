@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="11.909mm" height="16.6mm" viewBox="-5.954 -5.221 11.909 16.6">
+<title>M3 standoff</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<path id="face" inkscape:label="face" d="M -1.928,1.811 L -2.954,-0.411 L -2.954,5.746 L -1.928,7.968 Z" style="fill:#8f8f8f;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="face-2" inkscape:label="face-2" d="M 2.954,0.411 L 1.026,2.221 L 1.026,8.378 L 2.954,6.567 Z" style="fill:#8f8f8f;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="face-3" inkscape:label="face-3" d="M 1.026,2.221 L -1.928,1.811 L -1.928,7.968 L 1.026,8.378 Z" style="fill:#a8a8a8;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="top" inkscape:label="top" d="M 2.954,0.411 L 1.026,2.221 L -1.928,1.811 L -2.954,-0.411 L -1.026,-2.221 L 1.928,-1.811 Z" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="thread-hole" inkscape:label="thread-hole" cx="0" cy="0" rx="1.4" ry="1.103" style="fill:#444444;stroke:#000000;stroke-width:0.3;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+<circle id="label" inkscape:label="label" cx="7" cy="3" r="0.5" style="fill:#0066ff;stroke:none"/>
+<circle id="pin-1" inkscape:label="pin-1" cx="0" cy="0" r="0.35" style="fill:#00aa44;stroke:none"/>
+</g>
+</svg>

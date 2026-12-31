@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="25mm" height="27mm" viewBox="-1 -1 25 27">
+<title>Capacitor from the side, for insets</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<rect id="box" inkscape:label="box" x="0" y="0" width="23" height="25" rx="1" style="fill:#ffffff;stroke:#000000;stroke-width:0.25;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="long-lead-edge" inkscape:label="long-lead-edge" d="M 10.25,11.5 L 10.25,20.6" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="long-lead" inkscape:label="long-lead" d="M 10.25,11.5 L 10.25,20.6" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="short-lead-edge" inkscape:label="short-lead-edge" d="M 12.75,11.5 L 12.75,16.6" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="short-lead" inkscape:label="short-lead" d="M 12.75,11.5 L 12.75,16.6" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<rect id="body" inkscape:label="body" x="8.75" y="1.5" width="5.5" height="10.5" rx="0.7" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="stripe" inkscape:label="stripe" d="M 12.5,1.7 L 13.8,1.7 L 14.05,2.2 L 14.05,11.3 L 13.8,11.8 L 12.5,11.8 Z" style="fill:#444444;stroke:none;stroke-width:0;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="stripe-mark-1" inkscape:label="stripe-mark-1" d="M 12.85,3.6 L 13.75,3.6" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="stripe-mark-2" inkscape:label="stripe-mark-2" d="M 12.85,6.7 L 13.75,6.7" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="stripe-mark-3" inkscape:label="stripe-mark-3" d="M 12.85,9.8 L 13.75,9.8" style="fill:none;stroke:#ffffff;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<rect id="body-edge" inkscape:label="body-edge" x="8.75" y="1.5" width="5.5" height="10.5" rx="0.7" style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round"/>
+<text id="plus" inkscape:label="plus" x="10.25" y="23.9" style="font-family:Arial, Liberation Sans, sans-serif;font-size:3.2px;font-weight:bold;text-anchor:middle;fill:#000000;stroke:none">+</text>
+<text id="minus" inkscape:label="minus" x="12.75" y="19.6" style="font-family:Arial, Liberation Sans, sans-serif;font-size:3.2px;font-weight:bold;text-anchor:middle;fill:#000000;stroke:none">−</text>
+<text id="longer" inkscape:label="longer" x="4.5" y="16.6" style="font-family:Arial, Liberation Sans, sans-serif;font-size:2px;font-weight:bold;text-anchor:middle;fill:#000000;stroke:none">Longer</text>
+<text id="lead" inkscape:label="lead" x="4.5" y="18.8" style="font-family:Arial, Liberation Sans, sans-serif;font-size:2px;font-weight:bold;text-anchor:middle;fill:#000000;stroke:none">lead</text>
+<path id="longer-line" inkscape:label="longer-line" d="M 8.4,17 L 9.6,17" style="fill:none;stroke:#000000;stroke-width:0.25;stroke-linecap:round;stroke-linejoin:round"/>
+<text id="flag-1" inkscape:label="flag-1" x="19.1" y="6.2" style="font-family:Arial, Liberation Sans, sans-serif;font-size:2px;font-weight:bold;text-anchor:middle;fill:#000000;stroke:none">Stripe</text>
+<path id="flag-line" inkscape:label="flag-line" d="M 14.6,5.5 L 15.7,5.5" style="fill:none;stroke:#000000;stroke-width:0.25;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+</g>
+</svg>

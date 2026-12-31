@@ -1,0 +1,48 @@
+% Current paths while C1 charges (left) and discharges (right)
+\begin{tikzpicture}[
+    charge/.style={draw=black, line width=1.3pt},
+    discharge/.style={draw=black, line width=1.3pt},
+    idle/.style={draw=black!55, text=black!55},
+    pin/.style={font=\scriptsize},
+  ]
+  \ctikzset{resistors/scale=0.8, capacitors/scale=0.8}
+
+  % Charging
+  \begin{scope}
+    \node[font=\bfseries] at (1.5,8) {Charging};
+    \draw[charge] (0,6.4) node[vcc]{} node[above=12pt, text=black]{$V_{CC}$}
+      to[american resistor, l_=$R_4$] (0,4.2)
+      to[american resistor, l_=$R_\mathrm{key}$] (0,2)
+      to[capacitor, l_=$C_1$] (0,0.2) node[ground]{};
+    \draw[idle] (0,4.2) -- (3,4.2) -- (3,3.5) (3,2.7) -- (3,0.2) node[ground]{};
+    \draw[idle, line width=1pt] (3,2.7) -- (2.62,3.42);
+    \foreach \y in {3.5,2.7} \draw[idle, fill=white] (3,\y) circle (0.06);
+    \draw[idle] (0,2) -- (0.7,2) node[right, pin]{Pins 2 and 6};
+    \node[above, pin] at (1.5,4.2) {Pin 7};
+    \node[right, pin, align=left] at (3.2,3.1) {Transistor\\off};
+    \foreach \y in {6.0,4.35,2.3,0.5} \node[currarrow, rotate=-90, scale=1.5] at (0,\y) {};
+    \draw[charge, -{Latex[length=3mm]}, rounded corners=4pt] (0.55,6.2) -- (0.55,4.6) node[midway, right]{$i$};
+    \foreach \y in {4.2,2} \node[circ] at (0,\y) {};
+  \end{scope}
+
+  % Discharging
+  \begin{scope}[xshift=7.8cm]
+    \node[font=\bfseries] at (1.5,8) {Discharging};
+    \draw[idle] (0,6.4) node[vcc]{} node[above=12pt, text=black]{$V_{CC}$}
+      to[american resistor, l_=$R_4$, color=black!55] (0,4.2);
+    \draw[discharge] (0,0.2) node[ground]{}
+      to[capacitor, l=$C_1$] (0,2)
+      to[american resistor, l=$R_\mathrm{key}$] (0,4.2)
+      -- (3,4.2) -- (3,0.2) node[ground]{};
+    \foreach \y in {3.5,2.7} \draw[discharge, fill=white, line width=0.8pt] (3,\y) circle (0.08);
+    \draw[idle] (0,2) -- (0.7,2) node[right, pin]{Pins 2 and 6};
+    \node[above, pin] at (1.9,4.25) {Pin 7};
+    \node[right, pin, align=left] at (3.2,3.1) {Transistor\\on};
+    \foreach \y in {0.6,2.35,3.95} \node[currarrow, rotate=90, scale=1.5] at (0,\y) {};
+    \node[currarrow, scale=1.5] at (0.8,4.2) {};
+    \node[currarrow, rotate=-90, scale=1.5] at (3,1.2) {};
+    \draw[discharge, -{Latex[length=3mm]}, rounded corners=4pt] (0.55,2.35) -- (0.55,3.75) node[midway, right]{$i$};
+    \node[currarrow, rotate=-90, color=black!55] at (0,4.55) {};
+    \foreach \y in {4.2,2} \node[circ] at (0,\y) {};
+  \end{scope}
+\end{tikzpicture}

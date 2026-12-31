@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="15.547mm" height="16.332mm" viewBox="-7.774 -9.5 15.547 16.332">
+<title>Resistor, left to right</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<path id="below-lead-a-edge" inkscape:label="below-lead-a-edge" d="M 4.774,-1.369 L 4.774,1.094" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-a-edge" inkscape:label="lead-a-edge" d="M 2.913,-1.636 L 4.492,-2.089 L 4.774,-1.985 L 4.774,-1.369" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-a" inkscape:label="below-lead-a" d="M 4.774,-1.369 L 4.774,1.094" style="fill:none;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-a" inkscape:label="lead-a" d="M 2.913,-1.636 L 4.492,-2.089 L 4.774,-1.985 L 4.774,-1.369" style="fill:none;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="body" inkscape:label="body" d="M 2.637,-2.597 L -3.189,-0.926 A 1,0.211 73.996 0 0 -2.637,0.996 L 3.189,-0.675 A 1,0.211 73.996 0 0 2.637,-2.597 Z" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="band" inkscape:label="band" d="M 1.933,-2.395 L 1.557,-2.287 A 1,0.211 73.996 0 1 2.108,-0.365 L 2.484,-0.472 A 1,0.211 73.996 0 0 1.933,-2.395 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="band-2" inkscape:label="band-2" d="M 0.993,-2.125 L 0.617,-2.018 A 1,0.211 73.996 0 1 1.168,-0.095 L 1.544,-0.203 A 1,0.211 73.996 0 0 0.993,-2.125 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="band-3" inkscape:label="band-3" d="M 0.053,-1.856 L -0.323,-1.748 A 1,0.211 73.996 0 1 0.229,0.174 L 0.605,0.067 A 1,0.211 73.996 0 0 0.053,-1.856 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="band-4" inkscape:label="band-4" d="M -0.886,-1.586 L -1.262,-1.479 A 1,0.211 73.996 0 1 -0.711,0.444 L -0.335,0.336 A 1,0.211 73.996 0 0 -0.886,-1.586 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="band-5" inkscape:label="band-5" d="M -2.155,-1.223 L -2.531,-1.115 A 1,0.211 73.996 0 1 -1.98,0.808 L -1.604,0.7 A 1,0.211 73.996 0 0 -2.155,-1.223 Z" style="fill:#444444;stroke:none;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="body-edge" inkscape:label="body-edge" d="M 2.637,-2.597 L -3.189,-0.926 A 1,0.211 73.996 0 0 -2.637,0.996 L 3.189,-0.675 A 1,0.211 73.996 0 0 2.637,-2.597 Z" style="fill:none;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="end" inkscape:label="end" d="M -3.189,-0.926 A 1,0.211 73.996 0 0 -2.637,0.996 A 1,0.211 73.996 0 0 -3.189,-0.926 Z" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.315;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-b-edge" inkscape:label="below-lead-b-edge" d="M -4.774,1.369 L -4.774,3.832" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-b-edge" inkscape:label="lead-b-edge" d="M -2.913,0.035 L -4.492,0.488 L -4.774,0.753 L -4.774,1.369" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-b" inkscape:label="below-lead-b" d="M -4.774,1.369 L -4.774,3.832" style="fill:none;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-b" inkscape:label="lead-b" d="M -2.913,0.035 L -4.492,0.488 L -4.774,0.753 L -4.774,1.369" style="fill:none;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+<circle id="label" inkscape:label="label" cx="0" cy="-6.5" r="0.5" style="fill:#0066ff;stroke:none"/>
+<circle id="pin-a" inkscape:label="pin-a" cx="4.774" cy="1.094" r="0.35" style="fill:#00aa44;stroke:none"/>
+<circle id="pin-b" inkscape:label="pin-b" cx="-4.774" cy="3.832" r="0.35" style="fill:#00aa44;stroke:none"/>
+</g>
+</svg>

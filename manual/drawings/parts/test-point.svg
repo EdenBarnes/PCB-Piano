@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="9.2mm" height="15.847mm" viewBox="-4.6 -11 9.2 15.847">
+<title>Test point</title>
+<sodipodi:namedview id="view" pagecolor="#ffffff" bordercolor="#999999" inkscape:document-units="mm" showgrid="false"/>
+<g id="part" inkscape:label="Part" inkscape:groupmode="layer">
+<path id="below-lead-1-edge" inkscape:label="below-lead-1-edge" d="M 0,0 L 0,1.847" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-1-edge" inkscape:label="lead-1-edge" d="M 0,-0.185 L 0,0" style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="below-lead-1" inkscape:label="below-lead-1" d="M 0,0 L 0,1.847" style="fill:none;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="lead-1" inkscape:label="lead-1" d="M 0,-0.185 L 0,0" style="fill:none;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="bead-side" inkscape:label="bead-side" d="M -1.6,-0.8 L -1.6,0 A 1.6,1.261 0 0 0 1.6,0 L 1.6,-0.8 A 1.6,1.261 0 0 1 -1.6,-0.8 Z" style="fill:#d9d9d9;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<ellipse id="bead-top" inkscape:label="bead-top" cx="0" cy="-0.8" rx="1.6" ry="1.261" style="fill:#ffffff;stroke:#000000;stroke-width:0.45;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="loop-edge" inkscape:label="loop-edge" d="M 1.081,-1.11 L 1.081,-2.342 L 1.054,-2.512 L 0.974,-2.658 L 0.845,-2.773 L 0.674,-2.851 L 0.469,-2.887 L 0.24,-2.881 L 0,-2.832 L -0.24,-2.743 L -0.469,-2.618 L -0.674,-2.464 L -0.845,-2.288 L -0.974,-2.1 L -1.054,-1.908 L -1.081,-1.722 L -1.081,-0.49" style="fill:none;stroke:#000000;stroke-width:0.95;stroke-linecap:round;stroke-linejoin:round"/>
+<path id="loop" inkscape:label="loop" d="M 1.081,-1.11 L 1.081,-2.342 L 1.054,-2.512 L 0.974,-2.658 L 0.845,-2.773 L 0.674,-2.851 L 0.469,-2.887 L 0.24,-2.881 L 0,-2.832 L -0.24,-2.743 L -0.469,-2.618 L -0.674,-2.464 L -0.845,-2.288 L -0.974,-2.1 L -1.054,-1.908 L -1.081,-1.722 L -1.081,-0.49" style="fill:none;stroke:#ffffff;stroke-width:0.42;stroke-linecap:round;stroke-linejoin:round"/>
+</g>
+<g id="markers" inkscape:label="Markers" inkscape:groupmode="layer">
+<circle id="anchor" inkscape:label="anchor" cx="0" cy="0" r="0.5" style="fill:#ff0000;stroke:none"/>
+<circle id="label" inkscape:label="label" cx="0" cy="-8" r="0.5" style="fill:#0066ff;stroke:none"/>
+<circle id="pin-1" inkscape:label="pin-1" cx="0" cy="1.847" r="0.35" style="fill:#00aa44;stroke:none"/>
+</g>
+</svg>

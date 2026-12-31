@@ -45,6 +45,8 @@
 	\draw (0.5, -3.44) |- (0.5, -2);
 	\node[vcc](N4) at (-2.5, -4){} node[anchor=south] at (N4.text){\qty{9}{\volt}};
 	\node[ground] at (3.5, -4){};
+	\draw[dashed] (-3.1, -5.2) rectangle (4.1, -2.75);
+	\node[above right, font=\small] at (0.6, -2.75) {Tuner (optional)};
 	\foreach \p in {(-0.5,3), (0.5,3), (-4,1), (-4,0), (-3,0)}
 		\node[circ] at \p {};
 \end{tikzpicture}
